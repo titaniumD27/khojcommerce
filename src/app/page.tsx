@@ -13,7 +13,7 @@ export default async function HomePage() {
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Organization", name: "KHOJ Clothing", url: "https://khoj.example.com" },
+      { "@type": "Organization", name: "KHOJ Clothing", url: "https://khoj.examplee.com" },
       { "@type": "WebSite", name: "KHOJ Clothing", potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: "/search?q={search_term_string}" }, "query-input": "required name=search_term_string" } },
     ],
   };
@@ -21,6 +21,7 @@ export default async function HomePage() {
     <StorefrontEntry>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
       <Hero />
+
       <ProductGrid products={all} />
       <ProductPoster />
       <Bestsellers products={best} />

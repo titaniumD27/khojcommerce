@@ -3,10 +3,12 @@ import { productService } from "@/services";
 import ProductDetail from "@/components/products/ProductDetail";
 import ProductCard from "@/components/products/ProductCard";
 
-export async function generateStaticParams() {
-  const all = await productService.list();
-  return all.map((p) => ({ handle: p.handle }));
-}
+// export async function generateStaticParams() {
+//   const all = await productService.list();
+//   return all.map((p) => ({ handle: p.handle }));
+// }
+
+export const dynamic = "force-dynamic";
 
 export async function generateMetadata({ params }: { params: Promise<{ handle: string }> }) {
   const { handle } = await params;

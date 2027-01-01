@@ -2,13 +2,13 @@
   "name": "khoj-storefront",
   "version": "1.0.0",
   "private": true,
-  "description": "KHOJ Clothing storefront \u2014 independent Next.js frontend (Bangladesh, BDT). No backend required to run.",
+  "description": "KHOJ Clothing storefront — independent Next.js frontend (Bangladesh, BDT). No backend required to run.",
   "engines": {
     "node": ">=20.9.0"
   },
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "prisma generate && next build",
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",

@@ -4,7 +4,9 @@ import ProductPoster from "@/components/storefront/ProductPoster";
 import { ProductGrid, Bestsellers } from "@/components/storefront/HomeSections";
 import { productService } from "@/services";
 
-export const dynamic = "force-static";
+// export const dynamic = "force-static";
+
+export const dynamic = "force-dynamic";
 
 export default async function HomePage() {
   const [all, best] = await Promise.all([productService.list(), productService.bestsellers(8)]);

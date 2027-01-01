@@ -40,7 +40,7 @@ function createClient() {
 
   const adapter = new PrismaPg({
     connectionString,
-    max: 10,
+    max: 3,
     idleTimeoutMillis: 10000,
     connectionTimeoutMillis: 10000,
   });
